@@ -114,7 +114,7 @@ function render() {
     <main class="shell">
       <header class="topbar">
         <div class="brand"><span class="dot"></span><strong>Studio</strong></div>
-        <span class="by">by HTET MYET AUNG</span>
+        <span class="by">by Player5</span>
       </header>
 
       <section class="hero">
@@ -196,7 +196,7 @@ function render() {
         </div>
       </section>
 
-      <footer>Creator by <strong>HTET MYET AUNG</strong> 🧡</footer>
+      <footer>Creator by <strong>Player5</strong> 🧡</footer>
     </main>
   `;
 

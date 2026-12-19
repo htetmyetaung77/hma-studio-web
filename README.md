@@ -1,6 +1,6 @@
 # Studio Web
 
-HTET MYET AUNG ၏ project များကို တစ်နေရာတည်းမှာ ရှာဖွေဖွင့်နိုင်သော Vite web app။
+Player5 ၏ project များကို တစ်နေရာတည်းမှာ ရှာဖွေဖွင့်နိုင်သော Vite web app။
 
 ## Run
 
