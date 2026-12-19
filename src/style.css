@@ -281,3 +281,12 @@ footer strong { color: var(--ink); }
   text-decoration: none;
 }
 .contact-btn.primary { border-color: var(--orange); background: var(--orange); }
+
+/* Mobile overflow guard: card foot (label + live status) wraps instead of
+   squeezing past the card edge; socials stack on narrow phones. */
+.card-foot { flex-wrap: wrap; row-gap: 4px; }
+@media (max-width: 480px) {
+  .social-grid { grid-template-columns: 1fr; }
+  .hero { padding: 24px 20px; }
+  .by { letter-spacing: 0.04em; }
+}

@@ -38,7 +38,7 @@ const projects = [
     label: 'Data Store',
     icon: '📱',
     tone: 'mint',
-    description: 'Mobile data package များအတွက် Telegram store။',
+    description: 'Mobile data package များအတွက် Telegram store။ မကြာမီ ဖွင့်လှစ်မည်။',
     url: 'https://ayantan-data-store.onrender.com',
   },
   {
@@ -133,7 +133,7 @@ function render() {
 
       <label class="search">
         <span aria-hidden="true">🔍</span>
-        <input id="search" type="search" placeholder="Project ရှာရန်…" value="${query.replaceAll('"', '&quot;')}" />
+        <input id="search" type="search" placeholder="Project ရှာရန်…" value="${query.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')}" />
       </label>
 
       <nav class="chips" aria-label="အမျိုးအစား ရွေးရန်">
