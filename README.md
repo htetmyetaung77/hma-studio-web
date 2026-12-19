@@ -14,4 +14,4 @@ Production output က `studio/web/dist/` ထဲမှာ ထွက်ပါတ�
 
 ## Live
 
-https://hma-studio-web.vercel.app (Vercel production, project `hma-studio-web`)
+https://studio-player5.vercel.app (Vercel production, project `hma-studio-web`)
