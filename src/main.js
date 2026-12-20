@@ -6,76 +6,76 @@ const projects = [
     name: 'MM Channel Hub',
     category: 'bot',
     label: 'Telegram Bot',
-    icon: '🧭',
-    tone: 'peach',
-    description: 'မြန်မာ Telegram channel နှင့် group များကို အမျိုးအစားအလိုက် ရှာနိုင်သော directory။',
+    mark: 'MM',
+    description: 'A searchable directory of Myanmar Telegram channels and groups, organized by category and region.',
+    descriptionMy: 'မြန်မာ Telegram channel နှင့် group များကို အမျိုးအစားအလိုက် ရှာဖွေနိုင်သော directory။',
     url: 'https://mm-channel-hub.vercel.app/app',
   },
   {
-    id: 'sticker-craft',
-    name: 'Sticker Craft',
+    id: 'myanmar-ai-hub',
+    name: 'MYANMAR AI HUB',
     category: 'ai',
-    label: 'AI Studio',
-    icon: '🎨',
-    tone: 'rose',
-    description: 'AI ဖြင့် sticker နှင့် GIF များ ဖန်တီးနိုင်သော studio။',
-    url: 'https://sticker-craft-amber.vercel.app',
+    label: 'AI Platform',
+    mark: 'AI',
+    description: 'A suite of AI tools delivered as a Telegram Mini App and web app, with credits and subscriptions.',
+    descriptionMy: 'AI tool များကို Telegram Mini App နှင့် Web App အဖြစ် စုစည်းပေးထားသော platform။',
+    url: 'https://myanmar-ai-hub-tau.vercel.app',
   },
   {
     id: 'h-premium-store',
     name: 'H-Premium Store',
     category: 'store',
     label: 'Digital Store',
-    icon: '⭐',
-    tone: 'amber',
-    description: 'Telegram Premium နှင့် digital product များ ဝယ်ယူနိုင်သော store။',
+    mark: 'HP',
+    description: 'Telegram Premium, Stars, game top-ups and digital products with local payment methods.',
+    descriptionMy: 'Telegram Premium၊ Stars နှင့် game top-up များကို ပြည်တွင်းငွေပေးချေမှုဖြင့် ဝယ်ယူနိုင်သော store။',
     url: 'https://h-premium-store.vercel.app',
+  },
+  {
+    id: 'sticker-craft',
+    name: 'Sticker Craft',
+    category: 'ai',
+    label: 'AI Studio',
+    mark: 'SC',
+    description: 'An AI studio for creating Telegram stickers and GIFs in a range of art styles.',
+    descriptionMy: 'AI ဖြင့် Telegram sticker နှင့် GIF များ ဖန်တီးနိုင်သော studio။',
+    url: 'https://sticker-craft-amber.vercel.app',
   },
   {
     id: 'ayantan-data-store',
     name: 'အရမ်းတန် Data စတိုး',
     category: 'store',
     label: 'Data Store',
-    icon: '📱',
-    tone: 'mint',
-    description: 'Mobile data package များအတွက် Telegram store။ မကြာမီ ဖွင့်လှစ်မည်။',
+    mark: 'AT',
+    description: 'A Telegram store for mobile data packages across Myanmar operators. Opening soon.',
+    descriptionMy: 'မြန်မာ operator များ၏ mobile data package များအတွက် Telegram store။ မကြာမီ ဖွင့်လှစ်မည်။',
     url: 'https://ayantan-data-store.vercel.app',
-  },
-  {
-    id: 'myanmar-ai-hub',
-    name: 'MYANMAR AI HUB',
-    category: 'ai',
-    label: 'AI Tools',
-    icon: '🤖',
-    tone: 'sand',
-    description: 'AI tool များကို Telegram Mini App နှင့် Web App တွင် စုစည်းထားသော hub။',
-    url: 'https://myanmar-ai-hub-tau.vercel.app',
   },
   {
     id: 'myanmar-digital-hub',
     name: 'MYANMAR DIGITAL HUB',
     category: 'channel',
-    label: 'Tech Channel',
-    icon: '📣',
-    tone: 'sky',
-    description: 'IT, AI, Crypto နဲ့ digital နည်းပညာ သတင်းများကို မြန်မာလို နေ့တိုင်းတင်သော channel။',
+    label: 'Tech Media',
+    mark: 'DH',
+    description: 'Daily technology coverage in Burmese — IT, AI, crypto and digital tools.',
+    descriptionMy: 'IT၊ AI၊ Crypto နှင့် digital နည်းပညာ သတင်းများကို မြန်မာလို နေ့စဉ် တင်ဆက်သော channel။',
     url: 'https://t.me/myanmardigitalsHub',
   },
 ];
 
 const socials = [
-  { name: 'Telegram Channel', handle: '@myanmardigitalsHub', icon: '✈️', url: 'https://t.me/myanmardigitalsHub' },
-  { name: 'Facebook Page', handle: 'Myanmar Digital Hub', icon: '🔵', url: 'https://www.facebook.com/MyanmarDigitalHub' },
-  { name: 'TikTok', handle: '@myanmardigitalshub', icon: '🎵', url: 'https://www.tiktok.com/@myanmardigitalshub' },
-  { name: 'YouTube', handle: '@myanmardigitalshub', icon: '▶️', url: 'https://youtube.com/@myanmardigitalshub' },
+  { name: 'Telegram', handle: '@myanmardigitalsHub', url: 'https://t.me/myanmardigitalsHub' },
+  { name: 'Facebook', handle: 'Myanmar Digital Hub', url: 'https://www.facebook.com/MyanmarDigitalHub' },
+  { name: 'TikTok', handle: '@myanmardigitalshub', url: 'https://www.tiktok.com/@myanmardigitalshub' },
+  { name: 'YouTube', handle: '@myanmardigitalshub', url: 'https://youtube.com/@myanmardigitalshub' },
 ];
 
 const filters = [
-  { id: 'all', label: 'အားလုံး' },
-  { id: 'bot', label: 'Bot' },
+  { id: 'all', label: 'All' },
+  { id: 'bot', label: 'Bots' },
   { id: 'ai', label: 'AI' },
-  { id: 'store', label: 'Store' },
-  { id: 'channel', label: 'Channel' },
+  { id: 'store', label: 'Stores' },
+  { id: 'channel', label: 'Media' },
 ];
 
 let activeFilter = 'all';
@@ -91,20 +91,27 @@ function visibleProjects() {
     const matchesFilter = activeFilter === 'all' || project.category === activeFilter;
     const matchesQuery =
       !keyword ||
-      `${project.name} ${project.label} ${project.description}`.toLowerCase().includes(keyword);
+      `${project.name} ${project.label} ${project.description} ${project.descriptionMy}`
+        .toLowerCase()
+        .includes(keyword);
     return matchesFilter && matchesQuery;
   });
 }
 
 function statusHtml(project) {
   if (statuses === null) {
-    return '<span class="status checking"><i></i>စစ်နေတယ်…</span>';
+    return '<span class="status checking"><i></i>Checking</span>';
   }
   const up = statuses[project.id];
   if (up === undefined) return '';
   return up
-    ? '<span class="status up"><i></i>တက်နေတယ်</span>'
-    : '<span class="status down"><i></i>မတက်ဘူး</span>';
+    ? '<span class="status up"><i></i>Live</span>'
+    : '<span class="status down"><i></i>Offline</span>';
+}
+
+function liveCount() {
+  if (statuses === null) return '—';
+  return `${projects.filter((p) => statuses[p.id]).length} / ${projects.length}`;
 }
 
 function render() {
@@ -113,74 +120,84 @@ function render() {
   app.innerHTML = `
     <main class="shell">
       <header class="topbar">
-        <div class="brand"><span class="dot"></span><strong>Studio</strong></div>
-        <span class="by">by Player5</span>
+        <a class="brand" href="#" aria-label="Player5 Studio">
+          <span class="brand-mark">P5</span>
+          <span class="brand-text"><strong>Player5 Studio</strong><small>Digital products, Myanmar</small></span>
+        </a>
+        <a class="top-contact" href="https://t.me/player00h" target="_blank" rel="noreferrer">Contact</a>
       </header>
 
       <section class="hero">
-        <div class="hero-copy">
-          <p class="hello">မင်္ဂလာပါ 👋</p>
-          <h1>ငါ့ Project တွေ<br />ဒီမှာ အကုန်ရှိတယ်</h1>
-          <p class="sub">Bot, AI, Store နဲ့ Channel — ဝင်ချင်တာကို နှိပ်လိုက်ရုံပဲ။</p>
-          ${installPrompt ? '<button type="button" id="install" class="install">📲 App အဖြစ် ထည့်ရန်</button>' : ''}
+        <p class="eyebrow">Portfolio</p>
+        <h1>Telegram bots, AI tools<br />and digital stores.</h1>
+        <p class="lede">Built and operated end to end — product, engineering and day-to-day operations for a Myanmar audience.</p>
+        <p class="lede-my">Telegram bot၊ AI tool နှင့် digital store များကို အစအဆုံး တည်ဆောက်၍ လည်ပတ်နေပါသည်။</p>
+        <div class="stats">
+          <div class="stat"><strong>${projects.length}</strong><span>Projects</span></div>
+          <div class="stat"><strong>${liveCount()}</strong><span>Live now</span></div>
+          <div class="stat"><strong>4</strong><span>Platforms</span></div>
+          ${installPrompt ? '<button type="button" id="install" class="install">Install app</button>' : ''}
         </div>
-        <div class="hero-badge" aria-hidden="true">
-          <strong>${projects.length}</strong><span>projects</span>
-        </div>
-        <span class="blob blob-a" aria-hidden="true"></span>
-        <span class="blob blob-b" aria-hidden="true"></span>
       </section>
 
-      <label class="search">
-        <span aria-hidden="true">🔍</span>
-        <input id="search" type="search" placeholder="Project ရှာရန်…" value="${query.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')}" />
-      </label>
+      <section class="work" aria-label="Projects">
+        <div class="work-head">
+          <h2>Selected work</h2>
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.8-3.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <input id="search" type="search" placeholder="Search projects" value="${query.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')}" />
+          </label>
+        </div>
 
-      <nav class="chips" aria-label="အမျိုးအစား ရွေးရန်">
-        ${filters
-          .map(
-            (filter) => `
-              <button type="button" data-filter="${filter.id}" class="${activeFilter === filter.id ? 'active' : ''}">
-                ${filter.label}
-              </button>`,
-          )
-          .join('')}
-      </nav>
+        <nav class="filters" aria-label="Filter by category">
+          ${filters
+            .map(
+              (filter) => `
+                <button type="button" data-filter="${filter.id}" class="${activeFilter === filter.id ? 'active' : ''}">
+                  ${filter.label}
+                </button>`,
+            )
+            .join('')}
+        </nav>
 
-      <section class="bento" aria-live="polite">
-        ${
-          list.length
-            ? list
-                .map(
-                  (project, index) => `
-                    <a class="card tone-${project.tone} ${index === 0 ? 'wide' : ''}" href="${project.url}" target="_blank" rel="noreferrer">
-                      <span class="card-top">
-                        <span class="icon" aria-hidden="true">${project.icon}</span>
-                        <span class="go" aria-hidden="true">↗</span>
-                      </span>
-                      <span class="card-name">${project.name}</span>
-                      <span class="card-desc">${project.description}</span>
-                      <span class="card-foot">
-                        <span class="label">${project.label}</span>
-                        ${statusHtml(project)}
-                      </span>
-                    </a>`,
-                )
-                .join('')
-            : '<p class="empty">ကိုက်ညီတဲ့ project မတွေ့ဘူး ကွာ။ တခြားစကားလုံးနဲ့ ရှာကြည့်ပါ။</p>'
-        }
+        <div class="grid" aria-live="polite">
+          ${
+            list.length
+              ? list
+                  .map(
+                    (project) => `
+                      <a class="card" href="${project.url}" target="_blank" rel="noreferrer">
+                        <span class="card-top">
+                          <span class="mark" aria-hidden="true">${project.mark}</span>
+                          ${statusHtml(project)}
+                        </span>
+                        <span class="card-name">${project.name}</span>
+                        <span class="card-desc">${project.description}</span>
+                        <span class="card-desc-my">${project.descriptionMy}</span>
+                        <span class="card-foot">
+                          <span class="label">${project.label}</span>
+                          <span class="open">Open <span aria-hidden="true">↗</span></span>
+                        </span>
+                      </a>`,
+                  )
+                  .join('')
+              : '<p class="empty">No projects match your search.</p>'
+          }
+        </div>
       </section>
 
-      <section class="socials">
-        <h2>📣 MYANMAR DIGITAL HUB ကို Follow လုပ်ရန်</h2>
+      <section class="media">
+        <div class="section-head">
+          <h2>MYANMAR DIGITAL HUB</h2>
+          <p>Technology media in Burmese, published daily across four platforms.</p>
+        </div>
         <div class="social-grid">
           ${socials
             .map(
               (social) => `
                 <a class="social" href="${social.url}" target="_blank" rel="noreferrer">
-                  <span class="social-icon" aria-hidden="true">${social.icon}</span>
                   <span class="social-main"><strong>${social.name}</strong><small>${social.handle}</small></span>
-                  <span class="social-go" aria-hidden="true">›</span>
+                  <span class="social-go" aria-hidden="true">↗</span>
                 </a>`,
             )
             .join('')}
@@ -188,15 +205,23 @@ function render() {
       </section>
 
       <section class="contact">
-        <h2>💬 ဆက်သွယ်ရန်</h2>
-        <p>အလုပ်၊ project နဲ့ ပူးပေါင်းဆောင်ရွက်မှုများအတွက် Telegram မှာ စာပို့လို့ရပါတယ်။</p>
+        <div>
+          <h2>Work with the studio</h2>
+          <p>For projects, partnerships and product enquiries, message on Telegram.</p>
+          <p class="contact-my">အလုပ်၊ project နှင့် ပူးပေါင်းဆောင်ရွက်မှုများအတွက် Telegram မှ ဆက်သွယ်နိုင်ပါသည်။</p>
+        </div>
         <div class="contact-actions">
-          <a class="contact-btn primary" href="https://t.me/player00h" target="_blank" rel="noreferrer">✈️ Telegram @player00h</a>
-          <a class="contact-btn" href="https://github.com/htetmyetaung77" target="_blank" rel="noreferrer">🐙 GitHub</a>
+          <a class="btn primary" href="https://t.me/player00h" target="_blank" rel="noreferrer">Telegram @player00h</a>
+          <a class="btn" href="https://github.com/htetmyetaung77" target="_blank" rel="noreferrer">GitHub</a>
         </div>
       </section>
 
-      <footer>Creator by <strong>Player5</strong> 🧡</footer>
+      <footer>
+        <span>Player5 Studio</span>
+        <span class="foot-sep" aria-hidden="true"></span>
+        <span>Yangon, Myanmar</span>
+        <span class="foot-right">© ${new Date().getFullYear()} Player5</span>
+      </footer>
     </main>
   `;
 
