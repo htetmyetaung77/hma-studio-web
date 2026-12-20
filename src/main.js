@@ -212,7 +212,6 @@ function render() {
         </div>
         <div class="contact-actions">
           <a class="btn primary" href="https://t.me/player00h" target="_blank" rel="noreferrer">Telegram @player00h</a>
-          <a class="btn" href="https://github.com/htetmyetaung77" target="_blank" rel="noreferrer">GitHub</a>
         </div>
       </section>
 
