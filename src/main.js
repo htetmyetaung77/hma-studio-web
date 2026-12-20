@@ -9,7 +9,7 @@ const projects = [
     icon: '🧭',
     tone: 'peach',
     description: 'မြန်မာ Telegram channel နှင့် group များကို အမျိုးအစားအလိုက် ရှာနိုင်သော directory။',
-    url: 'https://mm-channel-hub.onrender.com/app',
+    url: 'https://mm-channel-hub.vercel.app/app',
   },
   {
     id: 'sticker-craft',
@@ -19,7 +19,7 @@ const projects = [
     icon: '🎨',
     tone: 'rose',
     description: 'AI ဖြင့် sticker နှင့် GIF များ ဖန်တီးနိုင်သော studio။',
-    url: 'https://stickercraft-gif-studio.onrender.com',
+    url: 'https://sticker-craft-amber.vercel.app',
   },
   {
     id: 'h-premium-store',
@@ -29,7 +29,7 @@ const projects = [
     icon: '⭐',
     tone: 'amber',
     description: 'Telegram Premium နှင့် digital product များ ဝယ်ယူနိုင်သော store။',
-    url: 'https://h-premium-store.onrender.com',
+    url: 'https://h-premium-store.vercel.app',
   },
   {
     id: 'ayantan-data-store',
@@ -39,7 +39,7 @@ const projects = [
     icon: '📱',
     tone: 'mint',
     description: 'Mobile data package များအတွက် Telegram store။ မကြာမီ ဖွင့်လှစ်မည်။',
-    url: 'https://ayantan-data-store.onrender.com',
+    url: 'https://ayantan-data-store.vercel.app',
   },
   {
     id: 'myanmar-ai-hub',
@@ -49,7 +49,7 @@ const projects = [
     icon: '🤖',
     tone: 'sand',
     description: 'AI tool များကို Telegram Mini App နှင့် Web App တွင် စုစည်းထားသော hub။',
-    url: 'https://myanmar-ai-hub.onrender.com',
+    url: 'https://myanmar-ai-hub-tau.vercel.app',
   },
   {
     id: 'myanmar-digital-hub',

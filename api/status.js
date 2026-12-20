@@ -2,11 +2,11 @@
 // (ok/status field), not just HTTP 200 — SPA fallback pages also return 200
 // for unknown paths, which would show a false "up" dot.
 const TARGETS = {
-  'mm-channel-hub': { url: 'https://mm-channel-hub.onrender.com/health', kind: 'json' },
-  'sticker-craft': { url: 'https://stickercraft-gif-studio.onrender.com/api/health', kind: 'json' },
-  'h-premium-store': { url: 'https://h-premium-store.onrender.com/api/health', kind: 'json' },
-  'ayantan-data-store': { url: 'https://ayantan-data-store.onrender.com/api/health', kind: 'json' },
-  'myanmar-ai-hub': { url: 'https://myanmar-ai-hub.onrender.com/api/health', kind: 'json' },
+  'mm-channel-hub': { url: 'https://mm-channel-hub.vercel.app/health', kind: 'json' },
+  'sticker-craft': { url: 'https://sticker-craft-amber.vercel.app/api/health', kind: 'json' },
+  'h-premium-store': { url: 'https://h-premium-store.vercel.app/api/health', kind: 'json' },
+  'ayantan-data-store': { url: 'https://ayantan-data-store.vercel.app/api/health', kind: 'json' },
+  'myanmar-ai-hub': { url: 'https://myanmar-ai-hub-tau.vercel.app/api/health', kind: 'json' },
   'myanmar-digital-hub': { url: 'https://t.me/myanmardigitalsHub', kind: 'telegram', marker: 'MYANMAR DIGITAL HUB' },
 };
 
