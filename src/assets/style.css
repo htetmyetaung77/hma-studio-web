@@ -1,13 +1,14 @@
 :root {
-  --bg: #0d0d0f;
-  --bg-soft: #131316;
-  --surface: #17171b;
-  --surface-hover: #1c1c21;
-  --line: #26262c;
-  --line-soft: #1f1f24;
-  --text: #f2f0ea;
-  --muted: #a7a49b;
-  --faint: #76736b;
+  /* Charcoal Soft background (option E, chosen 2026-12-22) */
+  --bg: #141417;
+  --bg-soft: #1a1a1e;
+  --surface: rgba(30, 30, 35, 0.78);
+  --surface-hover: rgba(38, 38, 44, 0.88);
+  --line: rgba(201, 162, 75, 0.16);
+  --line-soft: rgba(255, 255, 255, 0.07);
+  --text: #f4f1ea;
+  --muted: #ada99f;
+  --faint: #7e7a71;
   --gold: #c9a24b;
   --gold-soft: rgba(201, 162, 75, 0.14);
   --green: #3ecf7a;
@@ -23,8 +24,9 @@ body {
   margin: 0;
   overflow-x: hidden;
   background:
-    radial-gradient(900px 480px at 85% -10%, rgba(201, 162, 75, 0.09), transparent 60%),
-    var(--bg);
+    radial-gradient(900px 460px at 80% -12%, rgba(201, 162, 75, 0.10), transparent 60%),
+    radial-gradient(700px 420px at 0% 30%, rgba(201, 162, 75, 0.04), transparent 60%),
+    linear-gradient(180deg, #1c1c20, #141417 42%, #121214);
   color: var(--text);
   font-family: var(--font);
   -webkit-font-smoothing: antialiased;
@@ -126,8 +128,10 @@ h2 { margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.01em; }
 .card {
   min-width: 0;
   display: flex; flex-direction: column; padding: 22px;
-  border: 1px solid var(--line-soft); border-radius: var(--radius);
+  border: 1px solid rgba(255, 255, 255, 0.08); border-radius: var(--radius);
   background: var(--surface);
+  backdrop-filter: blur(14px) saturate(135%);
+  -webkit-backdrop-filter: blur(14px) saturate(135%);
   transition: border-color 0.15s, background 0.15s, transform 0.15s;
 }
 .card:hover {
@@ -180,8 +184,10 @@ h2 { margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.01em; }
 @media (min-width: 1020px) { .social-grid { grid-template-columns: repeat(4, 1fr); } }
 .social {
   display: flex; align-items: center; justify-content: space-between;
-  padding: 18px 20px; border: 1px solid var(--line-soft);
+  padding: 18px 20px; border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: var(--radius); background: var(--surface);
+  backdrop-filter: blur(14px) saturate(135%);
+  -webkit-backdrop-filter: blur(14px) saturate(135%);
   transition: border-color 0.15s, background 0.15s;
 }
 .social:hover { border-color: rgba(201, 162, 75, 0.55); background: var(--surface-hover); }
