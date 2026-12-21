@@ -34,7 +34,9 @@ export default async function handler(req, res) {
   const entries = await Promise.all(
     Object.entries(TARGETS).map(async ([id, target]) => [id, await check(target)]),
   );
-  res.setHeader('Cache-Control', 's-maxage=60, stale-while-revalidate=120');
+  // Short edge cache only: a transient false (cold start) must not stick
+  // around showing projects Offline after they recover.
+  res.setHeader('Cache-Control', 's-maxage=15, stale-while-revalidate=30');
   res.status(200).json({
     checkedAt: new Date().toISOString(),
     projects: Object.fromEntries(entries),

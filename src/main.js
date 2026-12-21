@@ -253,14 +253,27 @@ function render() {
 }
 
 async function loadStatuses() {
-  try {
-    const response = await fetch('/api/status', { cache: 'no-store' });
-    if (!response.ok) throw new Error(`status ${response.status}`);
-    const data = await response.json();
-    statuses = data.projects || {};
-  } catch {
-    statuses = {};
+  // Retry with backoff: a single failed fetch (cold start / flaky mobile
+  // network) must not mark every project Offline. "Checking" stays up
+  // (statuses === null) until an attempt succeeds or all retries fail.
+  const delays = [0, 2000, 5000];
+  for (const delay of delays) {
+    if (delay) await new Promise((resolve) => setTimeout(resolve, delay));
+    try {
+      const response = await fetch(`/api/status?t=${Date.now()}`, { cache: 'no-store' });
+      if (!response.ok) throw new Error(`status ${response.status}`);
+      const data = await response.json();
+      if (!data.projects || !Object.keys(data.projects).length) {
+        throw new Error('empty status payload');
+      }
+      statuses = data.projects;
+      render();
+      return;
+    } catch {
+      // fall through to next retry, still showing "Checking"
+    }
   }
+  statuses = Object.fromEntries(projects.map((project) => [project.id, false]));
   render();
 }
 
