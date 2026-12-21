@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Player5 Studio — Telegram bots, AI tools and digital stores, built and operated end to end." />
+    <meta name="theme-color" content="#0d0d0f" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Player5 Studio" />
+    <meta property="og:description" content="Telegram bots, AI tools and digital stores — built and operated end to end." />
+    <meta property="og:url" content="https://studio-player5.vercel.app/" />
+    <meta property="og:image" content="https://studio-player5.vercel.app/assets/icon-512.png" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <link rel="manifest" href="/assets/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/assets/icon-192.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Studio" />
+    <title>{{ title or studio.name }}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/style.css" />
+  </head>
+  <body data-lang="en">
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Player5 Studio">
+          <span class="brand-mark">P5</span>
+          <span class="brand-text"><strong>{{ studio.name }}</strong><small>{{ studio.tagline }}</small></span>
+        </a>
+        <nav class="top-actions" aria-label="Language and contact">
+          <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch language">မြန်မာ</button>
+          <a class="top-contact" href="{{ studio.contactUrl }}" target="_blank" rel="noreferrer">Contact</a>
+        </nav>
+      </header>
+
+      {{ content | safe }}
+
+      <footer>
+        <span>{{ studio.name }}</span>
+        <span class="foot-sep" aria-hidden="true"></span>
+        <span>Yangon, Myanmar</span>
+        <span class="foot-right">© <span id="year">2026</span> Player5</span>
+      </footer>
+    </main>
+    <script src="/assets/app.js" defer></script>
+  </body>
+</html>

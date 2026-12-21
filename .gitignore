@@ -1,2 +1,6 @@
 node_modules/
-dist/
+_site/
+screenshots/
+# PWA icons are generated at build time by scripts/generate-icons.mjs
+src/assets/icon-192.png
+src/assets/icon-512.png

@@ -7,6 +7,7 @@ const TARGETS = {
   'h-premium-store': { url: 'https://h-premium-store.vercel.app/api/health', kind: 'json' },
   'ayantan-data-store': { url: 'https://ayantan-data-store.vercel.app/api/health', kind: 'json' },
   'myanmar-ai-hub': { url: 'https://myanmar-ai-hub-tau.vercel.app/api/health', kind: 'json' },
+  'photomagic-mm': { url: 'https://photomagic-mm.vercel.app/api/health', kind: 'json' },
   'myanmar-digital-hub': { url: 'https://t.me/myanmardigitalsHub', kind: 'telegram', marker: 'MYANMAR DIGITAL HUB' },
 };
 
@@ -15,7 +16,7 @@ async function check(target) {
     const response = await fetch(target.url, {
       method: 'GET',
       redirect: 'follow',
-      signal: AbortSignal.timeout(20000),
+      signal: AbortSignal.timeout(15000),
       headers: { 'user-agent': 'hma-studio-web status check' },
     });
     if (!response.ok) return false;
@@ -37,6 +38,9 @@ export default async function handler(req, res) {
   // Short edge cache only: a transient false (cold start) must not stick
   // around showing projects Offline after they recover.
   res.setHeader('Cache-Control', 's-maxage=15, stale-while-revalidate=30');
+  // Public read-only status: allow the Eleventy preview / local build to
+  // fall back to the production endpoint cross-origin.
+  res.setHeader('Access-Control-Allow-Origin', '*');
   res.status(200).json({
     checkedAt: new Date().toISOString(),
     projects: Object.fromEntries(entries),

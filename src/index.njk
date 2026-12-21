@@ -1,0 +1,82 @@
+---
+layout: base.njk
+title: Player5 Studio
+---
+<section class="hero">
+  <p class="eyebrow">Portfolio</p>
+  <h1><span class="lang-en">{{ studio.heroTitleEn }}</span><span class="lang-my">{{ studio.heroTitleMy }}</span></h1>
+  <p class="lede lang-en">{{ studio.ledeEn }}</p>
+  <p class="lede-my">{{ studio.ledeMy }}</p>
+  <div class="stats">
+    <div class="stat"><strong>{{ studio.projects.length }}</strong><span>Projects</span></div>
+    <div class="stat"><strong id="live-count">—</strong><span>Live now</span></div>
+    <div class="stat"><strong>{{ studio.socials.length }}</strong><span>Platforms</span></div>
+    <button type="button" id="install" class="install" hidden>Install app</button>
+  </div>
+</section>
+
+<section class="work" aria-label="Projects">
+  <div class="work-head">
+    <h2><span class="lang-en">Selected work</span><span class="lang-my">Project များ</span></h2>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.8-3.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="search" type="search" placeholder="Search projects" />
+    </label>
+  </div>
+
+  <nav class="filters" aria-label="Filter by category">
+    {% for filter in studio.filters %}
+    <button type="button" data-filter="{{ filter.id }}"{% if filter.id == "all" %} class="active"{% endif %}>
+      <span class="lang-en">{{ filter.labelEn }}</span><span class="lang-my">{{ filter.labelMy }}</span>
+    </button>
+    {% endfor %}
+  </nav>
+
+  <div class="grid" id="project-grid" aria-live="polite">
+    {% for project in studio.projects %}
+    <a class="card" href="{{ project.url }}" target="_blank" rel="noreferrer"
+       data-category="{{ project.category }}"
+       data-search="{{ project.name }} {{ project.label }} {{ project.description }} {{ project.descriptionMy }}">
+      <span class="card-top">
+        <span class="mark" aria-hidden="true">{{ project.mark }}</span>
+        <span class="status checking" data-status="{{ project.id }}"><i></i>Checking</span>
+      </span>
+      <span class="card-name">{{ project.name }}</span>
+      <span class="card-desc lang-en">{{ project.description }}</span>
+      <span class="card-desc-my">{{ project.descriptionMy }}</span>
+      <span class="card-foot">
+        <span class="label">{{ project.label }}</span>
+        <span class="open">Open <span aria-hidden="true">↗</span></span>
+      </span>
+    </a>
+    {% endfor %}
+    <p class="empty" id="empty" hidden>No projects match your search.</p>
+  </div>
+</section>
+
+<section class="media">
+  <div class="section-head">
+    <h2>MYANMAR DIGITAL HUB</h2>
+    <p class="lang-en">Technology media in Burmese, published daily across four platforms.</p>
+    <p class="lang-my media-my">နည်းပညာသတင်းများကို မြန်မာလို နေ့စဉ် platform လေးခုတွင် တင်ဆက်နေပါသည်။</p>
+  </div>
+  <div class="social-grid">
+    {% for social in studio.socials %}
+    <a class="social" href="{{ social.url }}" target="_blank" rel="noreferrer">
+      <span class="social-main"><strong>{{ social.name }}</strong><small>{{ social.handle }}</small></span>
+      <span class="social-go" aria-hidden="true">↗</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="contact">
+  <div>
+    <h2><span class="lang-en">Work with the studio</span><span class="lang-my">Studio နှင့် အလုပ်လုပ်ရန်</span></h2>
+    <p class="lang-en">For projects, partnerships and product enquiries, message on Telegram.</p>
+    <p class="contact-my">အလုပ်၊ project နှင့် ပူးပေါင်းဆောင်ရွက်မှုများအတွက် Telegram မှ ဆက်သွယ်နိုင်ပါသည်။</p>
+  </div>
+  <div class="contact-actions">
+    <a class="btn primary" href="{{ studio.contactUrl }}" target="_blank" rel="noreferrer">Telegram {{ studio.contactHandle }}</a>
+  </div>
+</section>
