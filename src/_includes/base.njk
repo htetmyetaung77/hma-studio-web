@@ -19,18 +19,17 @@
     <title>{{ title or studio.name }}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/style.css" />
   </head>
-  <body data-lang="en">
+  <body>
     <main class="shell">
       <header class="topbar">
         <a class="brand" href="/" aria-label="Player5 Studio">
           <span class="brand-mark">P5</span>
           <span class="brand-text"><strong>{{ studio.name }}</strong><small>{{ studio.tagline }}</small></span>
         </a>
-        <nav class="top-actions" aria-label="Language and contact">
-          <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch language">မြန်မာ</button>
+        <nav class="top-actions" aria-label="Contact">
           <a class="top-contact" href="{{ studio.contactUrl }}" target="_blank" rel="noreferrer">Contact</a>
         </nav>
       </header>

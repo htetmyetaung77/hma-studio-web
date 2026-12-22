@@ -1,22 +1,8 @@
-// Player5 Studio — search/filter, EN/မြန်မာ toggle, live status, install prompt.
+// Player5 Studio — search/filter, live status, install prompt.
 (function () {
   'use strict';
 
   document.getElementById('year').textContent = new Date().getFullYear();
-
-  // Language toggle: EN default shows English + Burmese sub-lines (as before);
-  // မြန်မာ mode hides the English lines and promotes the Burmese ones.
-  var toggle = document.getElementById('lang-toggle');
-  toggle.addEventListener('click', function () {
-    var next = document.body.dataset.lang === 'en' ? 'my' : 'en';
-    document.body.dataset.lang = next;
-    document.documentElement.lang = next === 'my' ? 'my' : 'en';
-    toggle.textContent = next === 'en' ? 'မြန်မာ' : 'English';
-    try { localStorage.setItem('p5-lang', next); } catch (e) {}
-  });
-  try {
-    if (localStorage.getItem('p5-lang') === 'my') toggle.click();
-  } catch (e) {}
 
   // Search + category filter over the server-rendered cards.
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
@@ -132,4 +118,4 @@
 
 // Liquid Glass pointer light on buttons (subtle)
 (function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-document.addEventListener('pointermove',function(e){var t=e.target.closest('.btn,.top-contact,.lang-toggle,.install,.filters button');if(!t)return;var r=t.getBoundingClientRect();t.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');t.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');},{passive:true});})();
+document.addEventListener('pointermove',function(e){var t=e.target.closest('.btn,.top-contact,.install,.filters button');if(!t)return;var r=t.getBoundingClientRect();t.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');t.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');},{passive:true});})();

@@ -1,6 +1,6 @@
 # Player5 Studio
 
-An English and Burmese portfolio for Player5 Studio. Project listings and social links are in `src/_data/studio.json`.
+An English-language portfolio for Player5 Studio. Project listings and social links are in `src/_data/studio.json`.
 
 ## Run locally
 

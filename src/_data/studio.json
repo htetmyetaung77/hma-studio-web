@@ -1,1 +1,117 @@
-{"contactHandle":"@player00h","contactUrl":"https://t.me/player00h","filters":[{"id":"all","labelEn":"All","labelMy":"အားလုံး"},{"id":"bot","labelEn":"Bots","labelMy":"Bot များ"},{"id":"ai","labelEn":"AI","labelMy":"AI"},{"id":"store","labelEn":"Stores","labelMy":"Store များ"},{"id":"channel","labelEn":"Media","labelMy":"Media"}],"heroTitleEn":"Telegram bots, AI tools and digital stores.","heroTitleMy":"Telegram bot၊ AI tool နှင့် digital store များ။","ledeEn":"Built and operated end to end — product, engineering and day-to-day operations for a Myanmar audience.","ledeMy":"Telegram bot၊ AI tool နှင့် digital store များကို အစအဆုံး တည်ဆောက်၍ လည်ပတ်နေပါသည်။","name":"Player5 Studio","projects":[{"category":"bot","description":"A searchable directory of Myanmar Telegram channels and groups, organized by category and region.","descriptionMy":"မြန်မာ Telegram channel နှင့် group များကို အမျိုးအစားအလိုက် ရှာဖွေနိုင်သော directory။","id":"mm-channel-hub","label":"Telegram Bot","mark":"MM","name":"MM Channel Hub","url":"https://mm-channel-hub.vercel.app/app"},{"category":"ai","description":"A suite of AI tools delivered as a Telegram Mini App and web app, with credits and subscriptions.","descriptionMy":"AI tool များကို Telegram Mini App နှင့် Web App အဖြစ် စုစည်းပေးထားသော platform။","id":"myanmar-ai-hub","label":"AI Platform","mark":"AI","name":"MYANMAR AI HUB","url":"https://myanmar-ai-hub-tau.vercel.app"},{"category":"store","description":"Telegram Premium, Stars, game top-ups and digital products with local payment methods.","descriptionMy":"Telegram Premium၊ Stars နှင့် game top-up များကို ပြည်တွင်းငွေပေးချေမှုဖြင့် ဝယ်ယူနိုင်သော store။","id":"h-premium-store","label":"Digital Store","mark":"HP","name":"H-Premium Store","url":"https://h-premium-store.vercel.app"},{"category":"ai","description":"An AI studio for creating Telegram stickers and GIFs in a range of art styles.","descriptionMy":"AI ဖြင့် Telegram sticker နှင့် GIF များ ဖန်တီးနိုင်သော studio။","id":"sticker-craft","label":"AI Studio","mark":"SC","name":"Sticker Craft","url":"https://sticker-craft-amber.vercel.app"},{"category":"ai","description":"Transform your photo into Anime, Cartoon, 3D, Oil Painting, Cyberpunk or Watercolor styles. Free 3 photos a day, watch an ad for +1 more.","descriptionMy":"ကိုယ့်ပုံကို Anime၊ Cartoon၊ 3D စတဲ့ style များ ပြောင်းပေးသော AI Photo bot။ တစ်နေ့ အခမဲ့ ၃ ပုံ၊ ကြော်ငြာကြည့်ရင် +1 ပုံ။","id":"photomagic-mm","label":"AI Photo Bot","mark":"PM","name":"PhotoMagic MM","url":"https://t.me/PhotoMagic_MMBot"},{"category":"store","description":"Mobile data packages, VPN, MLBB Dia and PUBG UC top-ups for Myanmar, with wallet and local payments.","descriptionMy":"Mobile data package၊ VPN၊ MLBB Dia နှင့် PUBG UC top-up များကို ပြည်တွင်းငွေပေးချေမှုဖြင့် ဝယ်ယူနိုင်သော store။","id":"ayantan-data-store","label":"Data Store","mark":"AT","name":"အရမ်းတန် Data စတိုး","url":"https://ayantan-data-store.vercel.app"},{"category":"channel","description":"Daily technology coverage in Burmese — IT, AI, crypto and digital tools.","descriptionMy":"IT၊ AI၊ Crypto နှင့် digital နည်းပညာ သတင်းများကို မြန်မာလို နေ့စဉ် တင်ဆက်သော channel။","id":"myanmar-digital-hub","label":"Tech Media","mark":"DH","name":"MYANMAR DIGITAL HUB","url":"https://t.me/myanmardigitalsHub"}],"socials":[{"handle":"@myanmardigitalsHub","name":"Telegram","url":"https://t.me/myanmardigitalsHub"},{"handle":"Myanmar Digital Hub","name":"Facebook","url":"https://www.facebook.com/MyanmarDigitalHub"},{"handle":"@myanmardigitalshub","name":"TikTok","url":"https://www.tiktok.com/@myanmardigitalshub"},{"handle":"@myanmardigitalshub","name":"YouTube","url":"https://youtube.com/@myanmardigitalshub"}],"tagline":"Digital products, Myanmar"}
+{
+  "name": "Player5 Studio",
+  "tagline": "Digital products, Myanmar",
+  "contactHandle": "@player00h",
+  "contactUrl": "https://t.me/player00h",
+  "heroTitle": "Telegram bots, AI tools and digital stores.",
+  "lede": "Built and operated end to end — product, engineering and day-to-day operations for a Myanmar audience.",
+  "filters": [
+    {
+      "id": "all",
+      "label": "All"
+    },
+    {
+      "id": "bot",
+      "label": "Bots"
+    },
+    {
+      "id": "ai",
+      "label": "AI"
+    },
+    {
+      "id": "store",
+      "label": "Stores"
+    },
+    {
+      "id": "channel",
+      "label": "Media"
+    }
+  ],
+  "projects": [
+    {
+      "category": "bot",
+      "description": "A searchable directory of Myanmar Telegram channels and groups, organized by category and region.",
+      "id": "mm-channel-hub",
+      "label": "Telegram Bot",
+      "mark": "MM",
+      "name": "MM Channel Hub",
+      "url": "https://mm-channel-hub.vercel.app/app"
+    },
+    {
+      "category": "ai",
+      "description": "A suite of AI tools delivered as a Telegram Mini App and web app, with credits and subscriptions.",
+      "id": "myanmar-ai-hub",
+      "label": "AI Platform",
+      "mark": "AI",
+      "name": "MYANMAR AI HUB",
+      "url": "https://myanmar-ai-hub-tau.vercel.app"
+    },
+    {
+      "category": "store",
+      "description": "Telegram Premium, Stars, game top-ups and digital products with local payment methods.",
+      "id": "h-premium-store",
+      "label": "Digital Store",
+      "mark": "HP",
+      "name": "H-Premium Store",
+      "url": "https://h-premium-store.vercel.app"
+    },
+    {
+      "category": "ai",
+      "description": "An AI studio for creating Telegram stickers and GIFs in a range of art styles.",
+      "id": "sticker-craft",
+      "label": "AI Studio",
+      "mark": "SC",
+      "name": "Sticker Craft",
+      "url": "https://sticker-craft-amber.vercel.app"
+    },
+    {
+      "category": "ai",
+      "description": "Transform your photo into Anime, Cartoon, 3D, Oil Painting, Cyberpunk or Watercolor styles. Free 3 photos a day, watch an ad for +1 more.",
+      "id": "photomagic-mm",
+      "label": "AI Photo Bot",
+      "mark": "PM",
+      "name": "PhotoMagic MM",
+      "url": "https://t.me/PhotoMagic_MMBot"
+    },
+    {
+      "category": "store",
+      "description": "Mobile data packages, VPN, MLBB Dia and PUBG UC top-ups for Myanmar, with wallet and local payments.",
+      "id": "ayantan-data-store",
+      "label": "Data Store",
+      "mark": "AT",
+      "name": "Ayan Tan Data Store",
+      "url": "https://ayantan-data-store.vercel.app"
+    },
+    {
+      "category": "channel",
+      "description": "Daily technology coverage in Burmese — IT, AI, crypto and digital tools.",
+      "id": "myanmar-digital-hub",
+      "label": "Tech Media",
+      "mark": "DH",
+      "name": "MYANMAR DIGITAL HUB",
+      "url": "https://t.me/myanmardigitalsHub"
+    }
+  ],
+  "socials": [
+    {
+      "handle": "@myanmardigitalsHub",
+      "name": "Telegram",
+      "url": "https://t.me/myanmardigitalsHub"
+    },
+    {
+      "handle": "Myanmar Digital Hub",
+      "name": "Facebook",
+      "url": "https://www.facebook.com/MyanmarDigitalHub"
+    },
+    {
+      "handle": "@myanmardigitalshub",
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@myanmardigitalshub"
+    },
+    {
+      "handle": "@myanmardigitalshub",
+      "name": "YouTube",
+      "url": "https://youtube.com/@myanmardigitalshub"
+    }
+  ]
+}

@@ -14,7 +14,7 @@
   --green: #3ecf7a;
   --red: #e0564b;
   --radius: 14px;
-  --font: "Archivo", "Noto Sans Myanmar", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -70,7 +70,6 @@ button, input { font: inherit; }
   line-height: 1.12; letter-spacing: -0.015em;
 }
 .lede { margin: 22px 0 0; max-width: 560px; font-size: 17px; color: var(--muted); }
-.lede-my { margin: 10px 0 0; max-width: 560px; font-size: 15px; color: var(--faint); }
 .stats {
   display: flex; align-items: center; flex-wrap: wrap;
   margin-top: 40px; padding: 20px 0;
@@ -160,7 +159,6 @@ h2 { margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.01em; }
 
 .card-name { font-size: 18px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.3; }
 .card-desc { margin-top: 8px; font-size: 14.5px; color: var(--muted); }
-.card-desc-my { margin-top: 6px; font-size: 13.5px; color: var(--faint); overflow-wrap: anywhere; }
 .card-foot {
   display: flex; align-items: center; justify-content: space-between;
   margin-top: auto; padding-top: 20px;
@@ -205,7 +203,6 @@ h2 { margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.01em; }
   background: linear-gradient(135deg, var(--surface), var(--bg-soft));
 }
 .contact p { margin: 8px 0 0; color: var(--muted); font-size: 15px; max-width: 460px; }
-.contact .contact-my { color: var(--faint); font-size: 14px; }
 .contact-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 .btn {
   padding: 12px 22px; border: 1px solid var(--line); border-radius: 999px;
@@ -235,26 +232,13 @@ footer {
   .contact-actions, .contact-actions .btn { width: 100%; text-align: center; }
 }
 
-/* Eleventy build additions: language toggle + hidden states */
+/* Eleventy build additions: hidden states */
 .top-actions { display: flex; align-items: center; gap: 10px; }
-.lang-toggle {
-  padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px;
-  background: transparent; font-size: 13.5px; font-weight: 600; color: var(--muted);
-  cursor: pointer; transition: border-color 0.15s, color 0.15s;
-}
-.lang-toggle:hover { border-color: var(--gold); color: var(--gold); }
 .card[hidden], .install[hidden], .empty[hidden] { display: none; }
-.lang-my { display: none; }
-body[data-lang="my"] .lang-en { display: none; }
-body[data-lang="my"] .lang-my { display: inline; }
-body[data-lang="my"] .media-my { display: block; }
-body[data-lang="my"] .card-desc-my { font-size: 14.5px; color: var(--muted); margin-top: 8px; }
-body[data-lang="my"] .lede-my { font-size: 17px; color: var(--muted); margin-top: 22px; }
-body[data-lang="my"] .contact-my { font-size: 15px; color: var(--muted); }
 @media (max-width: 560px) {
   .brand-text small { font-size: 11px; }
-  .lang-toggle, .top-contact { padding: 7px 12px; font-size: 13px; }
   .top-actions { gap: 8px; }
+  .top-contact { padding: 7px 12px; font-size: 13px; }
 }
 
 /* === Premium Futuristic Liquid Glass — buttons & icons only (2026-12-22) === */
@@ -271,7 +255,7 @@ body[data-lang="my"] .contact-my { font-size: 15px; color: var(--muted); }
   --glass-outline:linear-gradient(135deg,rgba(255,255,255,.08),rgba(255,255,255,.02));
   --glass-destructive:linear-gradient(135deg,rgba(224,86,75,.32),rgba(224,86,75,.16));
 }
-.btn,.top-contact,.lang-toggle,.install,.filters button,.search input{
+.btn,.top-contact,.install,.filters button,.search input{
   position:relative; isolation:isolate;
   background:var(--glass-secondary);
   -webkit-backdrop-filter:blur(var(--glass-blur)) saturate(var(--glass-sat));
@@ -281,20 +265,20 @@ body[data-lang="my"] .contact-my { font-size: 15px; color: var(--muted); }
   transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
   overflow:hidden;
 }
-.btn::after,.top-contact::after,.lang-toggle::after,.install::after,.filters button::after{
+.btn::after,.top-contact::after,.install::after,.filters button::after{
   content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
   background:radial-gradient(120px 60px at var(--mx,50%) var(--my,0%),rgba(255,255,255,.28),transparent 70%);
   opacity:0; transition:opacity .2s ease;
 }
-.btn:hover,.top-contact:hover,.lang-toggle:hover,.install:hover,.filters button:hover{
+.btn:hover,.top-contact:hover,.install:hover,.filters button:hover{
   transform:translateY(-2px); box-shadow:var(--glass-hi),var(--glass-shadow-hover);
 }
-.btn:hover::after,.top-contact:hover::after,.lang-toggle:hover::after,.install:hover::after,.filters button:hover::after{opacity:1}
-.btn:active,.top-contact:active,.lang-toggle:active,.install:active,.filters button:active{transform:translateY(0) scale(.97)}
+.btn:hover::after,.top-contact:hover::after,.install:hover::after,.filters button:hover::after{opacity:1}
+.btn:active,.top-contact:active,.install:active,.filters button:active{transform:translateY(0) scale(.97)}
 .btn.primary,.filters button.active,.install{background:var(--glass-primary); color:#fff}
 .btn.destructive{background:var(--glass-destructive)}
 .btn:disabled,.filters button:disabled{opacity:.45; pointer-events:none}
-.btn:focus-visible,.top-contact:focus-visible,.lang-toggle:focus-visible,.install:focus-visible,.filters button:focus-visible,.search input:focus-visible,a:focus-visible{
+.btn:focus-visible,.top-contact:focus-visible,.install:focus-visible,.filters button:focus-visible,.search input:focus-visible,a:focus-visible{
   outline:2px solid var(--glass-cyan); outline-offset:3px;
 }
 .brand-mark,.mark{
@@ -305,17 +289,17 @@ body[data-lang="my"] .contact-my { font-size: 15px; color: var(--muted); }
   color:#fff;
 }
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
-  .btn,.top-contact,.lang-toggle,.install,.filters button,.search input{background:rgba(38,42,52,.94)}
   .btn.primary,.filters button.active,.install{background:linear-gradient(135deg,#1d6f7d,#3a5fb8)}
+  .btn,.top-contact,.install,.filters button{background:rgba(38,42,52,.94)}
   .brand-mark,.mark{background:rgba(38,42,52,.94)}
 }
 @media (max-width:640px){
   :root{--glass-blur:8px;--glass-shadow:0 4px 14px rgba(0,0,0,.35)}
-  .btn,.top-contact,.lang-toggle,.install,.filters button{min-height:44px}
+  .btn,.top-contact,.install,.filters button{min-height:44px}
 }
 @media (prefers-reduced-motion:reduce){
-  .btn,.top-contact,.lang-toggle,.install,.filters button{transition:none}
-  .btn:hover,.top-contact:hover,.lang-toggle:hover,.install:hover,.filters button:hover{transform:none}
+  .btn,.top-contact,.install,.filters button{transition:none}
+  .btn:hover,.top-contact:hover,.install:hover,.filters button:hover{transform:none}
 }
 .search input{max-width:100%;min-width:0}
 @media (max-width:640px){.filters{flex-wrap:wrap}.search{width:100%}.topbar{gap:8px}}
