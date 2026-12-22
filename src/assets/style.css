@@ -306,23 +306,24 @@ footer {
 .search input{flex:1 1 auto;width:auto;padding:6px 12px}
 .shell,.grid,.card{min-width:0}
 
-/* === Profile photo background (2026-12-22, user screenshot) === */
+/* === Cyan futuristic frame background (2026-12-22, user image) === */
 body{
-  background:linear-gradient(180deg,#35648c 0%,#1d3448 420px,#141417 820px,#121214 100%);
+  background:
+    radial-gradient(900px 520px at 50% -10%, rgba(30,180,220,.14), transparent 62%),
+    radial-gradient(700px 460px at 85% 42%, rgba(20,140,190,.07), transparent 60%),
+    linear-gradient(180deg,#02070d,#01040a 46%,#000308);
   position:relative;
 }
+/* Frame image: black centre becomes transparent via screen blend,
+   leaving the cyan border glowing around the viewport. */
 body::before{
-  content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
-  background:url('/assets/bg.jpg') center 54px/min(100%,780px) auto no-repeat;
-  opacity:1;
-  -webkit-mask-image:linear-gradient(180deg,#000 380px,transparent 580px);
-  mask-image:linear-gradient(180deg,#000 380px,transparent 580px);
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:60;
+  background:url('/assets/frame.jpg') center/100% 100% no-repeat;
+  mix-blend-mode:screen;
 }
-body::after{
-  content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
-  background:linear-gradient(180deg,rgba(16,32,48,.04) 0%,rgba(16,28,42,.28) 360px,rgba(18,18,20,.94) 780px);
-}
-.shell{position:relative;z-index:1}
+body::after{content:none}
+.shell{position:relative;z-index:1;padding:26px 52px 72px}
+@media (max-width:679px){.shell{padding:18px 34px 64px}.stat{padding-right:12px;margin-right:12px}.stat span{font-size:10px;letter-spacing:.08em}}
 .hero h1,.lede,.eyebrow,.brand-text{text-shadow:0 2px 16px rgba(0,0,0,.75),0 1px 3px rgba(0,0,0,.8)}
 
 /* === Futuristic HUD project panels (2026-12-22, user reference image) === */
