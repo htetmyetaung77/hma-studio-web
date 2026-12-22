@@ -21,6 +21,8 @@
       if (show) visible += 1;
     });
     empty.hidden = visible !== 0;
+    document.getElementById('project-grid').classList.toggle(
+      'hud-filtering', activeFilter !== 'all' || keyword !== '');
   }
 
   document.getElementById('search').addEventListener('input', function (event) {

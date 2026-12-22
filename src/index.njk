@@ -31,9 +31,28 @@ title: Player5 Studio
     {% endfor %}
   </nav>
 
-  <div class="grid" id="project-grid" aria-live="polite">
+  <div class="grid hud" id="project-grid" aria-live="polite">
+    <svg class="hud-links" viewBox="0 0 1000 760" preserveAspectRatio="none" aria-hidden="true">
+      <g fill="none" stroke="rgba(84,224,255,.55)" stroke-width="1.5">
+        <path d="M500 380 L368 250 L330 250"/><path d="M500 380 L632 250 L670 250"/>
+        <path d="M500 380 L330 380"/><path d="M500 380 L670 380"/>
+        <path d="M500 380 L368 530 L330 530"/><path d="M500 380 L632 530 L670 530"/>
+        <path d="M500 500 L500 590"/>
+      </g>
+      <g fill="#8ef1ff">
+        <circle cx="330" cy="250" r="5"/><circle cx="670" cy="250" r="5"/>
+        <circle cx="330" cy="380" r="5"/><circle cx="670" cy="380" r="5"/>
+        <circle cx="330" cy="530" r="5"/><circle cx="670" cy="530" r="5"/>
+        <circle cx="500" cy="590" r="5"/>
+      </g>
+    </svg>
+    <div class="hud-core" aria-hidden="true">
+      <div class="hud-hex"><div class="hud-hex-in">
+        <strong>P5</strong><span>PLAYER5<br/>CORE</span><small>{{ studio.projects.length }} SYSTEMS ONLINE</small>
+      </div></div>
+    </div>
     {% for project in studio.projects %}
-    <a class="card" href="{{ project.url }}" target="_blank" rel="noreferrer"
+    <a class="card hud-panel" href="{{ project.url }}" target="_blank" rel="noreferrer"
        data-category="{{ project.category }}"
        data-search="{{ project.name }} {{ project.label }} {{ project.description }}">
       <span class="card-top">
