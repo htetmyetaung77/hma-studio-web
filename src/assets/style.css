@@ -305,3 +305,22 @@ footer {
 @media (max-width:640px){.filters{flex-wrap:wrap}.search{width:100%}.topbar{gap:8px}}
 .search input{flex:1 1 auto;width:auto;padding:6px 12px}
 .shell,.grid,.card{min-width:0}
+
+/* === Profile photo background (2026-12-22, user screenshot) === */
+body{
+  background:linear-gradient(180deg,#35648c 0%,#1d3448 420px,#141417 820px,#121214 100%);
+  position:relative;
+}
+body::before{
+  content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
+  background:url('/assets/bg.jpg') center 54px/min(100%,780px) auto no-repeat;
+  opacity:1;
+  -webkit-mask-image:linear-gradient(180deg,#000 380px,transparent 580px);
+  mask-image:linear-gradient(180deg,#000 380px,transparent 580px);
+}
+body::after{
+  content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
+  background:linear-gradient(180deg,rgba(16,32,48,.04) 0%,rgba(16,28,42,.28) 360px,rgba(18,18,20,.94) 780px);
+}
+.shell{position:relative;z-index:1}
+.hero h1,.lede,.eyebrow,.brand-text{text-shadow:0 2px 16px rgba(0,0,0,.75),0 1px 3px rgba(0,0,0,.8)}
