@@ -313,3 +313,7 @@ footer{
   .card,.social,.top-contact,.install,.btn,.filters button{transition:none}
   .card:hover,.social:hover{transform:none}
 }
+
+/* December snowfall overlay (JS adds canvas only in December) */
+.snow-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+@media (prefers-reduced-motion:reduce){.snow-canvas{display:none}}

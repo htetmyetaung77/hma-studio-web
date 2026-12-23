@@ -1,7 +1,7 @@
 // Player5 Studio service worker — caches the portfolio shell only,
 // never external project pages or the live-status API.
 // Bump CACHE after shell changes (per README).
-const CACHE = 'player5-studio-v7';
+const CACHE = 'player5-studio-v8';
 const CORE = [
   '/',
   '/assets/style.css',
