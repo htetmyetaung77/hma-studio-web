@@ -2,6 +2,7 @@
 // (ok/status field), not just HTTP 200 — SPA fallback pages also return 200
 // for unknown paths, which would show a false "up" dot.
 const TARGETS = {
+  'tips-for-pass': { url: 'https://tipsforpass-mm.vercel.app/api/health', kind: 'json' },
   'mm-channel-hub': { url: 'https://mm-channel-hub.vercel.app/health', kind: 'json' },
   'sticker-craft': { url: 'https://sticker-craft-amber.vercel.app/api/health', kind: 'json' },
   'h-premium-store': { url: 'https://h-premium-store.vercel.app/api/health', kind: 'json' },

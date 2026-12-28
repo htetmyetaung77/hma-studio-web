@@ -30,6 +30,15 @@
   "projects": [
     {
       "category": "bot",
+      "description": "Exam prep for Grade 9–12 students as a Telegram Mini App — 7 subjects, 263 chapters and 1,300+ practice questions with answers and Premium.",
+      "id": "tips-for-pass",
+      "label": "Education App",
+      "mark": "TP",
+      "name": "Tips For Pass",
+      "url": "https://t.me/tips_for_pass_bot/tipsforpass"
+    },
+    {
+      "category": "bot",
       "description": "A searchable directory of Myanmar Telegram channels and groups, organized by category and region.",
       "id": "mm-channel-hub",
       "label": "Telegram Bot",
